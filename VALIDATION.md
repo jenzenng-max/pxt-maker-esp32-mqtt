@@ -63,4 +63,4 @@
 仓库： https://github.com/jenzenng-max/pxt-maker-esp32-mqtt
 版本：v0.1.0。发布前 25 项测试通过，PXT 编译和示例反编译通过。
 本次只发布扩展目录内容，不包含父项目历史、设备日志或真实凭据。
-实际 URL 安装结果在发布后验证。
+2026-12-04 已在真实 Maker 编辑器中创建全新的 ESP32 DevKit-C 项目，通过“扩展”搜索完整仓库 URL，找到 maker-esp32-mqtt，点击后成功安装。工具箱显示“ESP32 物联网”、Wi-Fi / MQTT 积木、消息事件和默认端口 8883。该验证使用 GitHub 扩展安装，未使用本地 custom.ts 示例替代。
