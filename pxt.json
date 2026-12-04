@@ -1,0 +1,17 @@
+{
+    "name": "maker-esp32-mqtt",
+    "description": "ESP32 DevKit-C 中文 Wi-Fi 与 MQTT TLS 积木",
+    "version": "0.1.0",
+    "license": "MIT",
+    "dependencies": {
+        "core": "*",
+        "mqtt": "*",
+        "net": "*"
+    },
+    "files": ["main.ts", "README.md"],
+    "testFiles": ["test.ts"],
+    "testDependencies": {"espressif-esp32-devkit-c": "*"},
+    "supportedTargets": ["maker"],
+    "public": true,
+    "preferredEditor": "tsprj"
+}

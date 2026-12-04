@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-04",
+  "target": "0.15.79",
+  "pxt": "13.1.5",
+  "tests": 25,
+  "testsPassed": 25,
+  "nativeBrowserCompile": true,
+  "sourceSha256": "40dc420fbc2f9c15e5505f2805339e929f2dc078b7082b872d8266b712a95a72",
+  "exampleSha256": "df8a9a01a65bcf1e62959ee870d3b14e236d71b6994e4bdafeab477e79885d36",
+  "hardwareVerified": false,
+  "independentReview": "passed after fixes"
+}

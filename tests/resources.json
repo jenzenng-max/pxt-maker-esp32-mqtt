@@ -1,0 +1,10 @@
+{
+  "pxtworker.js": {
+    "url": "https://cdn.makecode.com/commit/087336b66c30a76b403d68ee39b3694dd6c17c45/pxtworker.js",
+    "sha256": "59007bec425bb8b2bdede484f93969aa65b35c7375f96d563323bc9616753c7a"
+  },
+  "target.js": {
+    "url": "https://cdn.makecode.com/blob/f9bf8f486b8035214b0f3a3e052ee2985c2c6558/target.js",
+    "sha256": "587e77c0bffe04455160131d91dd8f7a3bdeb8be4652afb9130056de80d8087a"
+  }
+}
